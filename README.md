@@ -963,6 +963,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
+| [LLCformation.cc US LLC Fees MCP](https://llcformation.cc/api/mcp) | 免费免鉴权的美国 50 州 + DC LLC/C-Corp 法定注册费、年审费、特许经营税与 5 年真实成本 MCP 服务器（同时提供 JSON API 与 [GitHub 开放数据集](https://github.com/founden-bot/us-state-llc-fees)），便于出海及非美国创始人查询各州费用与合规成本。 | 远程服务 ☁️, 免鉴权公开端点, CC BY 4.0 开放数据 |
 
 ### 📁 文件系统与存储
 
